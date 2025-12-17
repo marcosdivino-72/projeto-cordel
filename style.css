@@ -1,0 +1,93 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    background-color: blue;
+}
+header{
+    background-color: black;
+    padding: 20px;
+  margin: auto;
+  
+}
+header >p {
+    text-align: center;
+   
+    color: white;
+   
+}header >h1{
+    margin: 10px;
+    color: white;
+       text-align: center;
+       font-size: clamp(1rem , 5vw , 3rem);
+   
+    
+   
+}
+header >p{
+    font-size: 1em;
+}
+.branco{
+    
+     
+    background-color: white;
+}
+.branco >p{
+    margin: 0 0 20px 20px;
+    font-size: clamp(1rem , 3vw , 3rem);
+     line-height: 2;
+     
+}
+.trasparente >p{
+    
+    
+  padding-left: 10px;
+    background-color: rgba(0, 0, 0, 0.473);
+    font-size: clamp(1rem , 3vw , 3rem);
+     line-height: 2;
+     color: white;
+     width: 40vw;
+     border: 1px solid rgb(0, 0, 0);
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    color: yellow;
+}
+
+
+
+.branco{
+
+     height: 50vw;
+
+}
+.trasparente{
+    padding: 20px;
+    background-image: url("imagens/background001.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    
+    
+    height: 50vw;
+    background-attachment: fixed;
+
+}
+#livro{
+     background-image: url("imagens/background002.jpg");
+
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color: white;
+    font-size: clamp(0.5rem, 3vw, 2rem);
+}
